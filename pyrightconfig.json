@@ -1,0 +1,8 @@
+{
+	"include": ["."],
+	"extraPaths": ["."],
+	"typeCheckingMode": "off",
+	"venvPath": "/Users/kallemakela/mambaforge/envs/",
+	"venv": "t"
+}
+  
